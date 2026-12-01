@@ -27,3 +27,9 @@ como índice de navegación.
 | 16 | GRASP y arquitectura por capas | [Sesión 16](sessions/session-16/README.md) |
 | 17 | Patron Repository | [Sesión 17](sessions/session-17/README.md) |
 | 18 | Herramientas para el proyecto: SoundSynth y JSON | [Sesión 18](sessions/session-18/README.md) |
+
+## Simulacros de examen
+
+[Cinco simulacros teóricos](exams/README.md), con tres preguntas por modelo,
+diseño UML en todos ellos y soluciones orientativas separadas. Basados en las
+sesiones 01–18, sin pedir escribir código Java.

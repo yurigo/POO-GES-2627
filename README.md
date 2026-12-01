@@ -30,6 +30,7 @@ como índice de navegación.
 
 ## Simulacros de examen
 
-[Cinco simulacros teóricos](exams/README.md), con tres preguntas por modelo,
-diseño UML en todos ellos y soluciones orientativas separadas. Basados en las
-sesiones 01–18, sin pedir escribir código Java.
+[Siete simulacros teóricos](exams/README.md), con soluciones orientativas
+separadas. Los cinco primeros incluyen diseño UML; los dos últimos practican
+diferencias entre conceptos, definiciones y análisis de código con propuestas
+de mejora. No se pide escribir ni completar código Java.

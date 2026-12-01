@@ -1,8 +1,8 @@
 # Simulacros de examen de POO
 
-Cinco modelos originales de repaso del material publicado en las sesiones 01–18. Son propuestas de práctica, no predicciones de las preguntas del examen real.
+Siete modelos originales de repaso del material publicado en las sesiones 01–18. Son propuestas de práctica, no predicciones de las preguntas del examen real.
 
-Cada modelo tiene **tres preguntas**, dura orientativamente **90 minutos** y suma **10 puntos**. No se pide escribir ni completar código Java. Se trabaja con conceptos, texto y diagramas de clases UML.
+Cada modelo tiene **tres preguntas**, dura orientativamente **90 minutos** y suma **10 puntos**. No se pide escribir ni completar código Java. Los modelos 01–05 trabajan con conceptos, texto y diagramas de clases UML; los modelos 06–07 añaden comparaciones de conceptos, definiciones y lectura crítica de fragmentos de código.
 
 ## Modelos
 
@@ -13,10 +13,12 @@ Cada modelo tiene **tres preguntas**, dura orientativamente **90 minutos** y sum
 | 03 | Laboratorio y resultados | [Simulacro 03](simulacro-03.md) | [Solución 03](solutions/simulacro-03.md) |
 | 04 | Seguimiento de actividad física | [Simulacro 04](simulacro-04.md) | [Solución 04](solutions/simulacro-04.md) |
 | 05 | Agenda de talleres | [Simulacro 05](simulacro-05.md) | [Solución 05](solutions/simulacro-05.md) |
+| 06 | Medición de constantes | [Simulacro 06](simulacro-06.md) | [Solución 06](solutions/simulacro-06.md) |
+| 07 | Registro de actividad física | [Simulacro 07](simulacro-07.md) | [Solución 07](solutions/simulacro-07.md) |
 
 Las soluciones están separadas para que los enunciados puedan utilizarse sin respuestas visibles.
 
-## Estructura y corrección
+## Estructura y corrección de los modelos 01–05
 
 | Pregunta | Formato | Puntos | Tiempo orientativo |
 | --- | --- | --- | --- |
@@ -34,6 +36,16 @@ Las soluciones están separadas para que los enunciados puedan utilizarse sin re
 - En las soluciones, los diagramas del dominio y las capas son dos vistas complementarias del mismo diseño; en el examen pueden integrarse o separarse.
 - Los errores de persistencia deben distinguirse de una consulta correcta con cero resultados. No se exigen transacciones, concurrencia ni garantías de entrega de mensajes.
 
+## Estructura y corrección de los modelos 06–07
+
+| Pregunta | Formato | Puntos | Tiempo orientativo |
+| --- | --- | --- | --- |
+| 1 | Diferencias entre tres pares de conceptos | 3 | 20 minutos |
+| 2 | Definición breve de seis conceptos | 2 | 20 minutos |
+| 3 | Explicación de un fragmento de código y revisión de diseño | 5 | 50 minutos |
+
+En la tercera pregunta se lee código existente, pero no se pide escribirlo ni completarlo. Se valora explicar el comportamiento, detectar problemas concretos y proponer mejoras justificadas.
+
 ## Cobertura y fuentes
 
 | Contenido del curso | Material | Presencia principal |
@@ -48,6 +60,7 @@ Las soluciones están separadas para que los enunciados puedan utilizarse sin re
 | GRASP, alta cohesión, bajo acoplamiento, SRP y capas | [16](../sessions/session-16/README.md) | Todos |
 | Contrato Repository e implementación sustituible | [17](../sessions/session-17/README.md) | Todos |
 | JSON, Gson y relación entre estructuras y objetos | [18](../sessions/session-18/README.md) | 03 y 05 |
+| Comparación de conceptos, vocabulario y lectura crítica de código | [02](../sessions/session-02/README.md), [08](../sessions/session-08/README.md), [12](../sessions/session-12/README.md), [15](../sessions/session-15/README.md), [16](../sessions/session-16/README.md) | 06 y 07 |
 
 La cobertura se refiere a conceptos de repaso, no a una evaluación exhaustiva de cada herramienta. SoundSynth no requiere memorizar su API. Solo se usa el principio de responsabilidad única de SOLID, tal como se introduce en la sesión 16.
 
